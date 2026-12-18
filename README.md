@@ -68,6 +68,14 @@
       <td><a href="https://github.com/ClickHouse/clickhouse-go">ClickHouse/clickhouse-go</a> ⭐ 3.3k+</td>
       <td>Golang driver for ClickHouse</td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/gookit/goutil">gookit/goutil</a> ⭐ 2.3k+</td>
+      <td>Go common utility functions and packages: int, string, array/slice, map, struct, convert, error, web/http, cli/flag, OS/ENV, filesystem, time and more</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/gookit/validate">gookit/validate</a> ⭐ 1.1k+</td>
+      <td>Go package for data validation and filtering, supporting Map, Struct and Form data</td>
+    </tr>
   </tbody>
 </table>
 
