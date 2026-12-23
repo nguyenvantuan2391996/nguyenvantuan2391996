@@ -24,11 +24,7 @@
 
 ### About Me
 
-- 🌱 I'm currently learning **Devops**
-- 👨‍💻 All of my projects are available at [github.com/nguyenvantuan2391996](https://github.com/nguyenvantuan2391996/)
-- 📝 I regularly write articles on [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.dev/)
-- 💬 Ask me about **System Design and Software Development**
-- ⚡ Fun fact: **Work hard and play hard**
+Software Engineer. This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.dev/)
 
 ### Languages & Tools
 
