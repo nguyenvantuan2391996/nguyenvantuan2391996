@@ -24,7 +24,7 @@
 
 ### About Me
 
-Software Engineer. This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.dev/)
+This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.dev/)
 
 ### Languages & Tools
 
