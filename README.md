@@ -69,6 +69,10 @@
       <td>Golang driver for ClickHouse</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/twmb/franz-go">twmb/franz-go</a> ⭐ 3.1k+</td>
+      <td>A feature-complete, pure Go library for Apache Kafka: producing, consuming, transacting, administrating and more</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/gookit/goutil">gookit/goutil</a> ⭐ 2.3k+</td>
       <td>Go common utility functions and packages: int, string, array/slice, map, struct, convert, error, web/http, cli/flag, OS/ENV, filesystem, time and more</td>
     </tr>
