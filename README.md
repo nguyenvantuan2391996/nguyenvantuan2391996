@@ -80,6 +80,10 @@ This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.d
       <td><a href="https://github.com/gookit/validate">gookit/validate</a> ⭐ 1.1k+</td>
       <td>Go package for data validation and filtering, supporting Map, Struct and Form data</td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/gookit/config">gookit/config</a> ⭐ 585+</td>
+      <td>Go configuration management (load, get, set, export), supporting JSON, YAML, TOML, Properties, INI, HCL, ENV and Flags</td>
+    </tr>
   </tbody>
 </table>
 
