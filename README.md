@@ -57,6 +57,10 @@ This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.d
       <td>Go Struct and Field validation, including Cross Field, Cross Struct, Map, Slice and Array diving</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/IBM/sarama">IBM/sarama</a> ⭐ 12.5k+</td>
+      <td>Sarama is a Go library for Apache Kafka</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/go-ozzo/ozzo-validation">go-ozzo/ozzo-validation</a> ⭐ 4.1k+</td>
       <td>An idiomatic Go validation package supporting configurable and extensible validation rules</td>
     </tr>
