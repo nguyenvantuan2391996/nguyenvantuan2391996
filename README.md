@@ -84,6 +84,10 @@ This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.d
       <td><a href="https://github.com/gookit/config">gookit/config</a> ⭐ 585+</td>
       <td>Go configuration management (load, get, set, export), supporting JSON, YAML, TOML, Properties, INI, HCL, ENV and Flags</td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/gookit/filter">gookit/filter</a> ⭐ 150+</td>
+      <td>Provide filtering, sanitizing, and conversion of Golang data</td>
+    </tr>
   </tbody>
 </table>
 
