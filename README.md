@@ -70,6 +70,11 @@ This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.d
       <td>The official Golang driver for MongoDB</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/olekukonko/tablewriter">olekukonko/tablewriter</a></td>
+      <td align="center">⭐&nbsp;4.8k+</td>
+      <td>Generate ASCII tables in Golang</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/go-ozzo/ozzo-validation">go-ozzo/ozzo-validation</a></td>
       <td align="center">⭐&nbsp;4.1k+</td>
       <td>An idiomatic Go validation package supporting configurable and extensible validation rules</td>
