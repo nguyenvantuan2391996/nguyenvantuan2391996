@@ -43,53 +43,53 @@ This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.d
 <table>
   <thead>
     <tr>
-      <th width="260">Project</th>
+      <th width="340" nowrap>Project</th>
       <th>Description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/samber/lo">samber/lo</a> ⭐ 21.4k+</td>
+      <td nowrap><a href="https://github.com/samber/lo">samber/lo</a>&nbsp;⭐&nbsp;21.4k+</td>
       <td>A Lodash-style Go library based on Go 1.18+ Generics (map, filter, contains, find...)</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/go-playground/validator">go-playground/validator</a> ⭐ 20.1k+</td>
+      <td nowrap><a href="https://github.com/go-playground/validator">go-playground/validator</a>&nbsp;⭐&nbsp;20.1k+</td>
       <td>Go Struct and Field validation, including Cross Field, Cross Struct, Map, Slice and Array diving</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/IBM/sarama">IBM/sarama</a> ⭐ 12.5k+</td>
+      <td nowrap><a href="https://github.com/IBM/sarama">IBM/sarama</a>&nbsp;⭐&nbsp;12.5k+</td>
       <td>Sarama is a Go library for Apache Kafka</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/mongodb/mongo-go-driver">mongodb/mongo-go-driver</a> ⭐ 8.5k+</td>
+      <td nowrap><a href="https://github.com/mongodb/mongo-go-driver">mongodb/mongo-go-driver</a>&nbsp;⭐&nbsp;8.5k+</td>
       <td>The official Golang driver for MongoDB</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/go-ozzo/ozzo-validation">go-ozzo/ozzo-validation</a> ⭐ 4.1k+</td>
+      <td nowrap><a href="https://github.com/go-ozzo/ozzo-validation">go-ozzo/ozzo-validation</a>&nbsp;⭐&nbsp;4.1k+</td>
       <td>An idiomatic Go validation package supporting configurable and extensible validation rules</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/ClickHouse/clickhouse-go">ClickHouse/clickhouse-go</a> ⭐ 3.3k+</td>
+      <td nowrap><a href="https://github.com/ClickHouse/clickhouse-go">ClickHouse/clickhouse-go</a>&nbsp;⭐&nbsp;3.3k+</td>
       <td>Golang driver for ClickHouse</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/twmb/franz-go">twmb/franz-go</a> ⭐ 3.1k+</td>
+      <td nowrap><a href="https://github.com/twmb/franz-go">twmb/franz-go</a>&nbsp;⭐&nbsp;3.1k+</td>
       <td>A feature-complete, pure Go library for Apache Kafka: producing, consuming, transacting, administrating and more</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/gookit/goutil">gookit/goutil</a> ⭐ 2.3k+</td>
+      <td nowrap><a href="https://github.com/gookit/goutil">gookit/goutil</a>&nbsp;⭐&nbsp;2.3k+</td>
       <td>Go common utility functions and packages: int, string, array/slice, map, struct, convert, error, web/http, cli/flag, OS/ENV, filesystem, time and more</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/gookit/validate">gookit/validate</a> ⭐ 1.1k+</td>
+      <td nowrap><a href="https://github.com/gookit/validate">gookit/validate</a>&nbsp;⭐&nbsp;1.1k+</td>
       <td>Go package for data validation and filtering, supporting Map, Struct and Form data</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/gookit/config">gookit/config</a> ⭐ 585+</td>
+      <td nowrap><a href="https://github.com/gookit/config">gookit/config</a>&nbsp;⭐&nbsp;585+</td>
       <td>Go configuration management (load, get, set, export), supporting JSON, YAML, TOML, Properties, INI, HCL, ENV and Flags</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/gookit/filter">gookit/filter</a> ⭐ 150+</td>
+      <td nowrap><a href="https://github.com/gookit/filter">gookit/filter</a>&nbsp;⭐&nbsp;150+</td>
       <td>Provide filtering, sanitizing, and conversion of Golang data</td>
     </tr>
   </tbody>
