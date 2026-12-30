@@ -61,6 +61,10 @@ This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.d
       <td>Sarama is a Go library for Apache Kafka</td>
     </tr>
     <tr>
+      <td><a href="https://github.com/mongodb/mongo-go-driver">mongodb/mongo-go-driver</a> ⭐ 8.5k+</td>
+      <td>The official Golang driver for MongoDB</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/go-ozzo/ozzo-validation">go-ozzo/ozzo-validation</a> ⭐ 4.1k+</td>
       <td>An idiomatic Go validation package supporting configurable and extensible validation rules</td>
     </tr>
