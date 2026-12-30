@@ -43,53 +43,65 @@ This is my blog: [tuannguyenhust.hashnode.dev](https://tuannguyenhust.hashnode.d
 <table>
   <thead>
     <tr>
-      <th nowrap>Project</th>
+      <th>Project</th>
+      <th>Stars</th>
       <th>Description</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td nowrap><a href="https://github.com/samber/lo">samber/&#8288;lo</a>&nbsp;⭐&nbsp;21.4k+</td>
+      <td><a href="https://github.com/samber/lo">samber/lo</a></td>
+      <td align="center">⭐&nbsp;21.4k+</td>
       <td>A Lodash-style Go library based on Go 1.18+ Generics (map, filter, contains, find...)</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/go-playground/validator">go&#8209;playground/&#8288;validator</a>&nbsp;⭐&nbsp;20.1k+</td>
+      <td><a href="https://github.com/go-playground/validator">go-playground/validator</a></td>
+      <td align="center">⭐&nbsp;20.1k+</td>
       <td>Go Struct and Field validation, including Cross Field, Cross Struct, Map, Slice and Array diving</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/IBM/sarama">IBM/&#8288;sarama</a>&nbsp;⭐&nbsp;12.5k+</td>
+      <td><a href="https://github.com/IBM/sarama">IBM/sarama</a></td>
+      <td align="center">⭐&nbsp;12.5k+</td>
       <td>Sarama is a Go library for Apache Kafka</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/mongodb/mongo-go-driver">mongodb/&#8288;mongo&#8209;go&#8209;driver</a>&nbsp;⭐&nbsp;8.5k+</td>
+      <td><a href="https://github.com/mongodb/mongo-go-driver">mongodb/mongo-go-driver</a></td>
+      <td align="center">⭐&nbsp;8.5k+</td>
       <td>The official Golang driver for MongoDB</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/go-ozzo/ozzo-validation">go&#8209;ozzo/&#8288;ozzo&#8209;validation</a>&nbsp;⭐&nbsp;4.1k+</td>
+      <td><a href="https://github.com/go-ozzo/ozzo-validation">go-ozzo/ozzo-validation</a></td>
+      <td align="center">⭐&nbsp;4.1k+</td>
       <td>An idiomatic Go validation package supporting configurable and extensible validation rules</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/ClickHouse/clickhouse-go">ClickHouse/&#8288;clickhouse&#8209;go</a>&nbsp;⭐&nbsp;3.3k+</td>
+      <td><a href="https://github.com/ClickHouse/clickhouse-go">ClickHouse/clickhouse-go</a></td>
+      <td align="center">⭐&nbsp;3.3k+</td>
       <td>Golang driver for ClickHouse</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/twmb/franz-go">twmb/&#8288;franz&#8209;go</a>&nbsp;⭐&nbsp;3.1k+</td>
+      <td><a href="https://github.com/twmb/franz-go">twmb/franz-go</a></td>
+      <td align="center">⭐&nbsp;3.1k+</td>
       <td>A feature-complete, pure Go library for Apache Kafka: producing, consuming, transacting, administrating and more</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/gookit/goutil">gookit/&#8288;goutil</a>&nbsp;⭐&nbsp;2.3k+</td>
+      <td><a href="https://github.com/gookit/goutil">gookit/goutil</a></td>
+      <td align="center">⭐&nbsp;2.3k+</td>
       <td>Go common utility functions and packages: int, string, array/slice, map, struct, convert, error, web/http, cli/flag, OS/ENV, filesystem, time and more</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/gookit/validate">gookit/&#8288;validate</a>&nbsp;⭐&nbsp;1.1k+</td>
+      <td><a href="https://github.com/gookit/validate">gookit/validate</a></td>
+      <td align="center">⭐&nbsp;1.1k+</td>
       <td>Go package for data validation and filtering, supporting Map, Struct and Form data</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/gookit/config">gookit/&#8288;config</a>&nbsp;⭐&nbsp;585+</td>
+      <td><a href="https://github.com/gookit/config">gookit/config</a></td>
+      <td align="center">⭐&nbsp;585+</td>
       <td>Go configuration management (load, get, set, export), supporting JSON, YAML, TOML, Properties, INI, HCL, ENV and Flags</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/gookit/filter">gookit/&#8288;filter</a>&nbsp;⭐&nbsp;150+</td>
+      <td><a href="https://github.com/gookit/filter">gookit/filter</a></td>
+      <td align="center">⭐&nbsp;150+</td>
       <td>Provide filtering, sanitizing, and conversion of Golang data</td>
     </tr>
   </tbody>
